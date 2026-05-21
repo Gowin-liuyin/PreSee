@@ -1,0 +1,26 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.pdb
+*.dbmdl
+
+# IDE
+.vs/
+.idea/
+*.swp
+*~
+
+# Publish output
+publish/
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Test artifacts
+test-files/
+TestResults/
